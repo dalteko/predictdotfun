@@ -1,0 +1,9 @@
+{
+  "evms": [
+    {
+      "chainSelectorName": "base-testnet-sepolia",
+      "marketAddress": "0x0000000000000000000000000000000000000000",
+      "gasLimit": "1000000"
+    }
+  ]
+}

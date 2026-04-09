@@ -1,0 +1,16 @@
+# CRE Project Configuration
+# Update RPCs and DON family for your deployment
+
+staging:
+  cre-cli:
+    don-family: "zone-a"
+  rpcs:
+    - chain-name: base-testnet-sepolia
+      url: ${BASE_SEPOLIA_RPC_URL}
+
+production:
+  cre-cli:
+    don-family: "zone-a"
+  rpcs:
+    - chain-name: base-mainnet
+      url: ${BASE_RPC_URL}
